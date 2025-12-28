@@ -1,0 +1,21 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@import "@fontsource/bebas-neue/400.css";
+
+@import "tailwindcss";
+
+@theme {
+  --font-headings: "Bebas Neue", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* COLORS */
+  --color-text: #e6e8f0;
+  --color-heading: #f5f7ff;
+  --color-muted: #9ca3b5;
+
+  --color-primary: #7c7cff;
+  --color-secondary: #4fd1ff;
+}
