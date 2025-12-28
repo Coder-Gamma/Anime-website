@@ -1,22 +1,36 @@
-@import "@fontsource/inter/400.css";
-@import "@fontsource/inter/500.css";
-@import "@fontsource/inter/600.css";
-@import "@fontsource/inter/700.css";
+@import "@fontsource/bebas-neue";
 
-@import "@fontsource/bebas-neue/400.css";
+@import "@fontsource-variable/plus-jakarta-sans";
 
 @import "tailwindcss";
 
 @theme {
   --font-headings: "Bebas Neue", sans-serif;
-  --font-body: "Inter", sans-serif;
+  --font-body: "Plus Jakarta Sans Variable", sans-serif;
 
-  /* COLORS */
-  --color-text: #f5f3ef;
-  
-  --color-heading: #f5f7ff;
-  --color-muted: #9ca3b5;
+  /* TEXT COLORS  */
+  --color-text: #b0b0c5;
+  --color-heading: #ececff;
+  --color-accent: #00f0ff;
 
-  --color-primary: #7c7cff;
-  --color-secondary: #4fd1ff;
+  --color-primary: #00f2ff;
+
+  --color-secondary: #083344;
+
+  /* BACKGROUND COLORS  */
+
+  --color-primaryButton: #7c7cff;
+  --color-secondaryButton: #1f1f2f;
+  --color-Badge: #00f0ff;
+
+  /* HOVER COLORS  */
+
+  --color-primaryHover: #9a9aff;
+  --color-secondaryHover: #29293f;
+  /* TRANSPARENT GRey COLOR */
+  --color-surface: rgba(255, 255, 255, 0.25);
 }
+
+/* :root {
+  --text:--color-text;
+} */

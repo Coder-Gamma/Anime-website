@@ -1,6 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import logo from "../assets/animero-logo.png";
 
 const Navbar = () => {
   return (
@@ -18,7 +17,7 @@ const Navbar = () => {
           <Link className="hover:text-primary" to="/">
             Home
           </Link>
-          <Link className="hover:text-primary" to="/">
+          <Link className="hover:text-primary " to="/">
             Anime
           </Link>
           <Link className="hover:text-primary" to="/">
@@ -31,8 +30,8 @@ const Navbar = () => {
 
         <div>
           <button
-            className="inline-flex justify-center items-center px-7 py-2 rounded-lg text-sm font-medium 
-          transition-all duration-300 ease-in-out active:scale-95 bg-text text-body hover:scale-105 hover:bg-primary hover:text-text text-primary"
+            className="inline-flex justify-center items-center px-6 py-1 rounded-lg  font-body text-heading
+          transition-all duration-300 ease-in-out active:scale-95 bg-primary/55 text-body hover:scale-105 hover:bg-accent hover:text-text"
           >
             Log In
           </button>
