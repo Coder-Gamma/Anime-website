@@ -15,8 +15,10 @@ const Hero = () => {
       {/* TEST USING A DARK OVERLAY */}
       <div className="absolute inset-0 bg-[#070818]/35" />
 
-      {/* NAVBAR COMES WITH POSITIONG ABSOLUTE  and than content */}
+      {/* NAVBAR  */}
       <Navbar />
+
+      {/* CONTENT HAITW; */}
     </section>
   );
 };
